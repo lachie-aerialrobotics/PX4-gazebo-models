@@ -577,10 +577,10 @@
       <jointName>rotor_0_joint</jointName>
       <linkName>rotor_0</linkName>
       <turningDirection>cw</turningDirection>
-      <timeConstantUp>0.0125</timeConstantUp>
-      <timeConstantDown>0.025</timeConstantDown>
-      <maxRotVelocity>1000</maxRotVelocity>
-      <motorConstant>6.542e-05</motorConstant>
+      <timeConstantUp>0.05</timeConstantUp>
+      <timeConstantDown>0.075</timeConstantDown>
+      <maxRotVelocity>629</maxRotVelocity>
+      <motorConstant>1.749e-04</motorConstant>
       <momentConstant>0.2155</momentConstant>
       <commandSubTopic>command/motor_speed</commandSubTopic>
       <motorNumber>0</motorNumber>
@@ -593,10 +593,10 @@
       <jointName>rotor_1_joint</jointName>
       <linkName>rotor_1</linkName>
       <turningDirection>ccw</turningDirection>
-      <timeConstantUp>0.0125</timeConstantUp>
-      <timeConstantDown>0.025</timeConstantDown>
-      <maxRotVelocity>1000</maxRotVelocity>
-      <motorConstant>6.542e-05</motorConstant>
+      <timeConstantUp>0.05</timeConstantUp>
+      <timeConstantDown>0.075</timeConstantDown>
+      <maxRotVelocity>629</maxRotVelocity>
+      <motorConstant>1.749e-04</motorConstant>
       <momentConstant>0.2155</momentConstant>
       <commandSubTopic>command/motor_speed</commandSubTopic>
       <motorNumber>1</motorNumber>
@@ -609,10 +609,10 @@
       <jointName>rotor_2_joint</jointName>
       <linkName>rotor_2</linkName>
       <turningDirection>cw</turningDirection>
-      <timeConstantUp>0.0125</timeConstantUp>
-      <timeConstantDown>0.025</timeConstantDown>
-      <maxRotVelocity>1000</maxRotVelocity>
-      <motorConstant>6.542e-05</motorConstant>
+      <timeConstantUp>0.05</timeConstantUp>
+      <timeConstantDown>0.075</timeConstantDown>
+      <maxRotVelocity>629</maxRotVelocity>
+      <motorConstant>1.749e-04</motorConstant>
       <momentConstant>0.2155</momentConstant>
       <commandSubTopic>command/motor_speed</commandSubTopic>
       <motorNumber>2</motorNumber>
@@ -625,10 +625,10 @@
       <jointName>rotor_3_joint</jointName>
       <linkName>rotor_3</linkName>
       <turningDirection>ccw</turningDirection>
-      <timeConstantUp>0.0125</timeConstantUp>
-      <timeConstantDown>0.025</timeConstantDown>
-      <maxRotVelocity>1000</maxRotVelocity>
-      <motorConstant>6.542e-05</motorConstant>
+      <timeConstantUp>0.05</timeConstantUp>
+      <timeConstantDown>0.075</timeConstantDown>
+      <maxRotVelocity>629</maxRotVelocity>
+      <motorConstant>1.749e-04</motorConstant>
       <momentConstant>0.2155</momentConstant>
       <commandSubTopic>command/motor_speed</commandSubTopic>
       <motorNumber>3</motorNumber>
@@ -641,10 +641,10 @@
       <jointName>rotor_4_joint</jointName>
       <linkName>rotor_4</linkName>
       <turningDirection>cw</turningDirection>
-      <timeConstantUp>0.0125</timeConstantUp>
-      <timeConstantDown>0.025</timeConstantDown>
-      <maxRotVelocity>1000</maxRotVelocity>
-      <motorConstant>6.542e-05</motorConstant>
+      <timeConstantUp>0.05</timeConstantUp>
+      <timeConstantDown>0.075</timeConstantDown>
+      <maxRotVelocity>629</maxRotVelocity>
+      <motorConstant>1.749e-04</motorConstant>
       <momentConstant>0.2155</momentConstant>
       <commandSubTopic>command/motor_speed</commandSubTopic>
       <motorNumber>4</motorNumber>
@@ -657,10 +657,10 @@
       <jointName>rotor_5_joint</jointName>
       <linkName>rotor_5</linkName>
       <turningDirection>ccw</turningDirection>
-      <timeConstantUp>0.0125</timeConstantUp>
-      <timeConstantDown>0.025</timeConstantDown>
-      <maxRotVelocity>1000</maxRotVelocity>
-      <motorConstant>6.542e-05</motorConstant>
+      <timeConstantUp>0.05</timeConstantUp>
+      <timeConstantDown>0.075</timeConstantDown>
+      <maxRotVelocity>629</maxRotVelocity>
+      <motorConstant>1.749e-04</motorConstant>
       <momentConstant>0.2155</momentConstant>
       <commandSubTopic>command/motor_speed</commandSubTopic>
       <motorNumber>5</motorNumber>
