@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  x500 resembling the remora drone: SIYI A8 mini-like gimbal camera (siyi_a8_mini) under the nose
+  and an Ainstein US-D1-like downward radar altimeter (approximated by a single-beam gpu_lidar on
+  lidar_sensor_link, which PX4's gz_bridge turns into distance_sensor -> MAVLink DISTANCE_SENSOR).
+-->
+<sdf version='1.9'>
+  <model name='x500_siyi'>
+    <self_collide>false</self_collide>
+    <include merge='true'>
+      <uri>model://x500</uri>
+    </include>
+
+    <include merge='true'>
+      <uri>model://siyi_a8_mini</uri>
+      <pose relative_to="base_link">0.12 0 -0.03 0 0 0</pose>
+    </include>
+    <joint name="siyi_attach_joint" type="fixed">
+      <parent>base_link</parent>
+      <child>siyi_mount_link</child>
+    </joint>
+
+    <!-- US-D1-like radar altimeter: 0.3-50 m, 10 Hz (as on the remora drone), ~4.5 cm noise -->
+    <link name="lidar_sensor_link">
+      <pose relative_to="base_link">-0.06 0 -0.05 0 1.5708 0</pose>
+      <inertial>
+        <mass>0.001</mass>
+        <inertia><ixx>1e-5</ixx><iyy>1e-5</iyy><izz>1e-5</izz><ixy>0</ixy><ixz>0</ixz><iyz>0</iyz></inertia>
+      </inertial>
+      <visual name="usd1_visual">
+        <geometry><box><size>0.012 0.06 0.08</size></box></geometry>
+        <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material>
+      </visual>
+      <sensor name="lidar" type="gpu_lidar">
+        <pose>0 0 0 3.14159 0 0</pose>
+        <update_rate>10</update_rate>
+        <ray>
+          <scan>
+            <horizontal><samples>1</samples><resolution>1</resolution><min_angle>0</min_angle><max_angle>0</max_angle></horizontal>
+            <vertical><samples>1</samples><resolution>1</resolution><min_angle>0</min_angle><max_angle>0</max_angle></vertical>
+          </scan>
+          <range><min>0.315</min><max>50.0</max><resolution>0.01</resolution></range>
+          <noise><type>gaussian</type><mean>0</mean><stddev>0.045</stddev></noise>
+        </ray>
+        <always_on>1</always_on>
+        <visualize>false</visualize>
+      </sensor>
+    </link>
+    <joint name="lidar_sensor_joint" type="fixed">
+      <parent>base_link</parent>
+      <child>lidar_sensor_link</child>
+    </joint>
+
+    <!-- True vehicle attitude at 200 Hz for the gimbal stabilization (siyi_sim) -->
+    <plugin filename="gz-sim-odometry-publisher-system" name="gz::sim::systems::OdometryPublisher">
+      <dimensions>3</dimensions>
+      <odom_publish_frequency>200</odom_publish_frequency>
+      <odom_topic>/model/x500_siyi_0/siyi_odom</odom_topic>
+      <odom_frame>world</odom_frame>
+      <robot_base_frame>base_link</robot_base_frame>
+    </plugin>
+  </model>
+</sdf>
