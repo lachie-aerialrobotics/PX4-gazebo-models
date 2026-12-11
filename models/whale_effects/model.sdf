@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <!-- Resource holder only: whale_sim spawns its own blow / white-water models using these files. -->
+  <model name="whale_effects"><static>true</static><link name="link"/></model>
+</sdf>

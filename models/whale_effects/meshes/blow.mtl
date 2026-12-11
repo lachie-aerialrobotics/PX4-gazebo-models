@@ -1,0 +1,5 @@
+newmtl blow
+Ka 1 1 1
+Kd 1 1 1
+map_Kd ../materials/textures/blow.png
+map_d ../materials/textures/blow.png

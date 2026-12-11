@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sdf version="1.9">
+  <!-- Raw file for reference only (x286 root scale): px4-mpc's whale_sim spawns the converted
+       meshes. See model.config. -->
+  <model name="blue_whale">
+    <static>true</static>
+    <link name="body">
+      <visual name="body">
+        <geometry><mesh><uri>model://blue_whale/meshes/blue_whale.glb</uri></mesh></geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>
