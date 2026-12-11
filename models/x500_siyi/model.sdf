@@ -51,6 +51,26 @@
       <child>lidar_sensor_link</child>
     </joint>
 
+    <!-- Biopsy dart launcher, as remora's launcher_tf (base_link_intrinsic -> launcher: 0.1 m left,
+         67 deg below the body's horizontal). Visual only: px4_mpc darts.py flies the darts from
+         its muzzle (0.25 m along it). -->
+    <link name="launcher_link">
+      <pose relative_to="base_link">0 0.1 0 0 1.16937 0</pose>
+      <inertial>
+        <mass>0.001</mass>
+        <inertia><ixx>1e-5</ixx><iyy>1e-5</iyy><izz>1e-5</izz><ixy>0</ixy><ixz>0</ixz><iyz>0</iyz></inertia>
+      </inertial>
+      <visual name="launcher_tube">
+        <pose>0.125 0 0 0 1.5707963 0</pose>
+        <geometry><cylinder><radius>0.016</radius><length>0.25</length></cylinder></geometry>
+        <material><ambient>0.15 0.15 0.15 1</ambient><diffuse>0.15 0.15 0.15 1</diffuse></material>
+      </visual>
+    </link>
+    <joint name="launcher_joint" type="fixed">
+      <parent>base_link</parent>
+      <child>launcher_link</child>
+    </joint>
+
     <!-- True vehicle attitude at 200 Hz for the gimbal stabilization (siyi_sim) -->
     <plugin filename="gz-sim-odometry-publisher-system" name="gz::sim::systems::OdometryPublisher">
       <dimensions>3</dimensions>

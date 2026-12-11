@@ -125,8 +125,11 @@
       <child>siyi_camera_link</child>
       <axis>
         <xyz>0 1 0</xyz>
-        <!-- A8 mini controllable pitch: 25 deg up to 90 deg down (positive = down) -->
-        <limit><lower>-0.4363</lower><upper>1.5708</upper><effort>10</effort><velocity>-1</velocity></limit>
+        <!-- A8 mini: commanded pitch 25 deg up to 90 deg down from the horizon (siyi_sim clamps
+             it), but the stabilization can take the joint further (here to 135 deg down from the
+             body, its mechanical range), e.g. holding straight down while the drone pitches up
+             (positive = down) -->
+        <limit><lower>-0.4363</lower><upper>2.3562</upper><effort>10</effort><velocity>-1</velocity></limit>
       </axis>
     </joint>
 
