@@ -7,7 +7,10 @@
       <real_time_update_rate>250</real_time_update_rate>
     </physics>
     <gravity>0 0 -9.8</gravity>
-    <magnetic_field>6e-06 2.3e-05 -4.2e-05</magnetic_field>
+    <!-- Earth field at the origin (Exmouth Gulf, -21.95, 114.22) from PX4's own world magnetic
+         model tables (so the sim compass agrees with what EKF2 expects): 52.8 uT, declination
+         ~0, inclination -54 deg (southern hemisphere: points up). ENU, tesla. -->
+    <magnetic_field>-4.2e-09 3.088e-05 4.288e-05</magnetic_field>
     <atmosphere type="adiabatic"/>
     <scene>
       <grid>false</grid>
