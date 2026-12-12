@@ -57,6 +57,39 @@
       <uri>model://sea_surface</uri>
       <pose>0 0 0 0 0 0</pose>
     </include>
+    <!-- The water surface (still ripples). px4-mpc sea_ripples parks it and swaps in moving
+         frames of the same surface. Declared after sea_surface: transparent visuals are drawn in
+         declaration order, deepest first. -->
+    <model name="sea_water">
+      <static>true</static>
+      <pose>0 0 0 0 0 0</pose>
+      <link name="link">
+    <visual name="water">
+      <cast_shadows>false</cast_shadows>
+      <transparency>0.35</transparency>
+      <geometry>
+        <mesh>
+          <uri>model://sea_surface/meshes/sea.obj</uri>
+        </mesh>
+      </geometry>
+      <material>
+        <ambient>0.6 0.7 0.8 1</ambient>
+        <diffuse>0.9 0.95 1 1</diffuse>
+        <specular>0.3 0.3 0.3 1</specular>
+        <pbr>
+          <metal>
+            <albedo_map>model://sea_surface/materials/textures/water.png</albedo_map>
+            <!-- wind ripples (0.3-4 m, ~11 deg mean slope) on a glossy surface: the sun's
+                 reflection breaks up into a glitter path, the glare the real camera gets -->
+            <normal_map>model://sea_surface/materials/textures/water_normal.png</normal_map>
+            <roughness>0.15</roughness>
+            <metalness>0.0</metalness>
+          </metal>
+        </pbr>
+      </material>
+    </visual>
+      </link>
+    </model>
     <!-- Sun. Full specular: with the sea's rippled glossy surface this gives the glitter / glare
          path. px4-mpc sea_lighting moves it and adds clouds at runtime. -->
     <light name="sunUTC" type="directional">

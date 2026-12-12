@@ -60,13 +60,13 @@
               <color sid="emission">0 0 0 1</color>
             </emission>
             <ambient>
-              <color sid="ambient">0.7019608 0.7019608 0.7019608 1</color>
+              <color sid="ambient">0.16 0.16 0.16 1</color>
             </ambient>
             <diffuse>
-              <color sid="diffuse">0.7019608 0.7019608 0.7019608 1</color>
+              <color sid="diffuse">0.16 0.16 0.16 1</color>
             </diffuse>
             <reflectivity>
-              <float sid="specular">0.3</float>
+              <float sid="specular">0.1</float>
             </reflectivity>
             <index_of_refraction>
               <float sid="ior">1.45</float>
@@ -119,7 +119,7 @@
               <texture texture="CF_png-sampler" texcoord="UVMap"/>
             </diffuse>
             <reflectivity>
-              <float sid="specular">1</float>
+              <float sid="specular">0.25</float>
             </reflectivity>
             <index_of_refraction>
               <float sid="ior">1.45</float>
@@ -136,13 +136,13 @@
               <color sid="emission">0 0 0 1</color>
             </emission>
             <ambient>
-              <color sid="ambient">0.3185468 0.3185468 0.3185468 1</color>
+              <color sid="ambient">0.2 0.2 0.2 1</color>
             </ambient>
             <diffuse>
-              <color sid="diffuse">0.3185468 0.3185468 0.3185468 1</color>
+              <color sid="diffuse">0.2 0.2 0.2 1</color>
             </diffuse>
             <reflectivity>
-              <float sid="specular">1</float>
+              <float sid="specular">0.4</float>
             </reflectivity>
             <index_of_refraction>
               <float sid="ior">1.45</float>
@@ -228,13 +228,13 @@
               <color sid="emission">0 0 0 1</color>
             </emission>
             <ambient>
-              <color sid="ambient">0.5225216 0.5225216 0.5225216 1</color>
+              <color sid="ambient">0.09 0.09 0.09 1</color>
             </ambient>
             <diffuse>
-              <color sid="diffuse">0.5225216 0.5225216 0.5225216 1</color>
+              <color sid="diffuse">0.09 0.09 0.09 1</color>
             </diffuse>
             <reflectivity>
-              <float sid="specular">0.5</float>
+              <float sid="specular">0.1</float>
             </reflectivity>
             <index_of_refraction>
               <float sid="ior">1.45</float>
